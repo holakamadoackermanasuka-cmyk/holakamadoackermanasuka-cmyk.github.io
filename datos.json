@@ -9,6 +9,16 @@
  "correo": "hola.kamadoackermanasuka@gmail.com",
  "foto_principal": "portada.jpg?v=20819",
  "portada_ancha": true,
+ "carrusel": [
+  "carrusel/01.jpg?v=1798804310",
+  "carrusel/02.jpg?v=1798804310",
+  "carrusel/03.jpg?v=1798804310",
+  "carrusel/04.jpg?v=1798804310",
+  "carrusel/05.jpg?v=1798804310",
+  "carrusel/06.jpg?v=1798804310",
+  "carrusel/07.jpg?v=1798804310",
+  "carrusel/08.jpg?v=1798804310"
+ ],
  "fondo": "fondo.jpg?v=1798803691",
  "redes": [
   {
