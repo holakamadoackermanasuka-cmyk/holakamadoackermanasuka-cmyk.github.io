@@ -1346,8 +1346,20 @@
  ],
  "videos": [
   {
+   "url": "https://youtube.com/shorts/L-5OwTDcHk4",
+   "texto": "Feliz año, gente.",
+   "red": "YouTube",
+   "fecha_txt": "1 ene 2027"
+  },
+  {
    "url": "https://youtube.com/shorts/Al2gLraI_WM",
    "texto": "¿Cuál de estos te ha dejado sin dormir?",
+   "red": "YouTube",
+   "fecha_txt": "1 ene 2027"
+  },
+  {
+   "url": "https://youtube.com/shorts/xiRuwNBrjjc",
+   "texto": "Una Nochevieja en Sevilla, luces que parecen pixel art y el frío que te corta la nariz.",
    "red": "YouTube",
    "fecha_txt": "1 ene 2027"
   },
@@ -1386,18 +1398,6 @@
    "texto": "Mándaselo a tu dúo de partidas y cuéntanos tu top en los comentarios.",
    "red": "YouTube",
    "fecha_txt": "30 dic 2026"
-  },
-  {
-   "url": "https://youtube.com/shorts/Au3jZZJjJXE",
-   "texto": "Luces y sombras, ¿qué prefieres?",
-   "red": "YouTube",
-   "fecha_txt": "30 dic 2026"
-  },
-  {
-   "url": "https://youtube.com/shorts/nwu9USpceXM",
-   "texto": "Un día de invierno en Sevilla con vibes dark y gamer.",
-   "red": "YouTube",
-   "fecha_txt": "29 dic 2026"
   }
  ],
  "fotos": [
@@ -1422,31 +1422,31 @@
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/06.jpg?v=1797297528",
+   "src": "fotos/06.jpg?v=1794259530",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/07.jpg?v=1794259530",
+   "src": "fotos/07.jpg?v=1797297528",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/08.jpg?v=1797988670",
+   "src": "fotos/08.jpg?v=1794259530",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/09.jpg?v=1794259530",
+   "src": "fotos/09.jpg?v=1797988670",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/10.jpg?v=1796172525",
+   "src": "fotos/10.jpg?v=1794259530",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/11.jpg?v=1797815739",
+   "src": "fotos/11.jpg?v=1796172525",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/12.jpg?v=1794259530",
+   "src": "fotos/12.jpg?v=1797815739",
    "alt": "Asuka, imagen generada con IA"
   }
  ],
