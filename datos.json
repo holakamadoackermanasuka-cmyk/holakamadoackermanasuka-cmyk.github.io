@@ -1346,6 +1346,12 @@
  ],
  "videos": [
   {
+   "url": "https://www.instagram.com/reel/Dhp3gaAhfaz/",
+   "texto": "¿Cuál de estos te ha dejado sin dormir?",
+   "red": "Instagram",
+   "fecha_txt": "1 ene 2027"
+  },
+  {
    "url": "https://youtube.com/shorts/Fj2g5ASIwzg",
    "texto": "Gracias por este año, ¡nos vemos en la cuenta atrás!",
    "red": "YouTube",
@@ -1390,12 +1396,6 @@
   {
    "url": "https://youtube.com/shorts/nwu9USpceXM",
    "texto": "Un día de invierno en Sevilla con vibes dark y gamer.",
-   "red": "YouTube",
-   "fecha_txt": "29 dic 2026"
-  },
-  {
-   "url": "https://youtube.com/shorts/KXkSAoy7lsE",
-   "texto": "¿Te has quedado tirada entre luces y sombras?",
    "red": "YouTube",
    "fecha_txt": "29 dic 2026"
   }
