@@ -1314,8 +1314,8 @@
    "duracion": "3:20"
   },
   {
-   "videoclip": "",
-   "youtube": "",
+   "videoclip": "videoclips/vc-noche-en-ruedas.mp4",
+   "youtube": "https://www.youtube.com/watch?v=8Bcl-2rJUEw",
    "id": "noche-en-ruedas",
    "titulo": "Noche en Ruedas",
    "mp3": "canciones/noche-en-ruedas.mp3",
@@ -1346,9 +1346,9 @@
  ],
  "videos": [
   {
-   "url": "https://www.instagram.com/reel/Dhp3gaAhfaz/",
+   "url": "https://youtube.com/shorts/Al2gLraI_WM",
    "texto": "¿Cuál de estos te ha dejado sin dormir?",
-   "red": "Instagram",
+   "red": "YouTube",
    "fecha_txt": "1 ene 2027"
   },
   {
@@ -1422,33 +1422,41 @@
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/06.jpg?v=1794259530",
+   "src": "fotos/06.jpg?v=1797297528",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/07.jpg?v=1797988670",
+   "src": "fotos/07.jpg?v=1794259530",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/08.jpg?v=1794259530",
+   "src": "fotos/08.jpg?v=1797988670",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/09.jpg?v=1796172525",
+   "src": "fotos/09.jpg?v=1794259530",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/10.jpg?v=1797815739",
+   "src": "fotos/10.jpg?v=1796172525",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/11.jpg?v=1794259530",
+   "src": "fotos/11.jpg?v=1797815739",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/12.jpg?v=1797729257",
+   "src": "fotos/12.jpg?v=1794259530",
    "alt": "Asuka, imagen generada con IA"
   }
  ],
- "videoclips": []
+ "videoclips": [
+  {
+   "titulo": "Noche en Ruedas",
+   "video": "videoclips/vc-noche-en-ruedas.mp4",
+   "poster": "videoclips/vc-noche-en-ruedas.jpg",
+   "youtube": "https://www.youtube.com/watch?v=8Bcl-2rJUEw",
+   "fecha_txt": "1 ene 2027"
+  }
+ ]
 }
