@@ -8,6 +8,8 @@
  },
  "correo": "hola.kamadoackermanasuka@gmail.com",
  "foto_principal": "portada.jpg?v=20819",
+ "portada_ancha": true,
+ "fondo": "fondo.jpg?v=1798803691",
  "redes": [
   {
    "red": "instagram",
@@ -42,6 +44,8 @@
  ],
  "canciones": [
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "ritmo-de-luz-y-motor",
    "titulo": "Ritmo de Luz y Motor",
    "mp3": "canciones/ritmo-de-luz-y-motor.mp3",
@@ -55,6 +59,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "luces-y-moto-en-navidad",
    "titulo": "Luces y Moto en Navidad",
    "mp3": "canciones/luces-y-moto-en-navidad.mp3",
@@ -68,6 +74,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "fuego-y-copas-en-navidad",
    "titulo": "Fuego y Copas en Navidad",
    "mp3": "canciones/fuego-y-copas-en-navidad.mp3",
@@ -81,6 +89,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "bromas-de-nieve-en-abril",
    "titulo": "Bromas de Nieve en Abril",
    "mp3": "canciones/bromas-de-nieve-en-abril.mp3",
@@ -94,6 +104,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "risas-en-la-giralda",
    "titulo": "Risas en la Giralda",
    "mp3": "canciones/risas-en-la-giralda.mp3",
@@ -107,6 +119,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "navidad-en-la-rueda",
    "titulo": "Navidad en la Rueda",
    "mp3": "canciones/navidad-en-la-rueda.mp3",
@@ -120,6 +134,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "luz-de-navidad-en-la-giralda",
    "titulo": "Luz de Navidad en la Giralda",
    "mp3": "canciones/luz-de-navidad-en-la-giralda.mp3",
@@ -133,6 +149,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "ritmo-de-nieve-en-la-giralda",
    "titulo": "Ritmo de Nieve en la Giralda",
    "mp3": "canciones/ritmo-de-nieve-en-la-giralda.mp3",
@@ -146,6 +164,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "ritmo-de-nieve-en-el-alba",
    "titulo": "Ritmo de Nieve en el Alba",
    "mp3": "canciones/ritmo-de-nieve-en-el-alba.mp3",
@@ -159,6 +179,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "navidad-en-la-giralda",
    "titulo": "Navidad en la Giralda",
    "mp3": "canciones/navidad-en-la-giralda.mp3",
@@ -172,6 +194,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "brilla-la-giralda",
    "titulo": "Brilla la Giralda",
    "mp3": "canciones/brilla-la-giralda.mp3",
@@ -185,12 +209,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "mirada-de-la-luz",
    "titulo": "Mirada de la Luz",
    "mp3": "canciones/mirada-de-la-luz.mp3",
    "descarga": "Asuka - Mirada de la Luz.mp3",
    "portada": "portadas/mirada-de-la-luz.jpg",
-   "estilo": "Poptrap",
+   "estilo": "Pop trap",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\nSusurro del viento entre los árboles de Konoha,\nmi mano aprieta el puño, el corazón late bajo el sakura.\n\n[Verse 1]\nCrecí entre sombras, bajo la mirada de mi clan,\nun lazo rojo en la frente, el peso de un legado sin fin.\nPerdí a mi madre en la noche, su perfume quedó en la brisa,\naprendí a ocultar mi voz, a esconder el temblor que me visita.\n\n[Pre-Chorus]\nY aunque el miedo me ate los labios, sé que el valor nace\ncuando el silencio se rompe con un simple destello.\n\n[Chorus]\nMirada de la luz, no me dejes caer,\nmirada de la luz, aquí estaré.\nSiento el latido, el pulso del futuro,\nmirada de la luz, siempre te veré.\n\n[Verse 2]\nDesde lejos observo al chico que nunca notó mi sombra,\nsus pasos son ecos que sigo, mi pecho vibra en la sombra.\nDecido abrir la puerta del miedo, dejar que el 808 retumbe,\nmis cuerdas de piano cantan la promesa de un nuevo rumbo.\n\n[Chorus]\nMirada de la luz, no me dejes caer,\nmirada de la luz, aquí estaré.\nSiento el latido, el pulso del futuro,\nmirada de la luz, siempre te veré.\n\n[Bridge]\nY si el destino me llama a ser la hoja que protege,\nrenaceré del silencio, romperé la cadena que me ate.\n\n[Final Chorus]\nMirada de la luz, no me dejes caer,\nmirada de la luz, aquí estaré.\nSiento el latido, el pulso del futuro,\nmirada de la luz, ahora soy yo.\n\n[Outro]\nEl eco del piano se apaga, pero mi voz sigue en la brisa,\nun susurro de Hinata, un sueño que nunca se olvida.",
    "fecha": "2026-12-24",
@@ -198,6 +224,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "cacahuetes-en-mi-cabeza",
    "titulo": "Cacahuetes en mi cabeza",
    "mp3": "canciones/cacahuetes-en-mi-cabeza.mp3",
@@ -211,6 +239,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "caballero-de-la-sombra",
    "titulo": "Caballero de la Sombra",
    "mp3": "canciones/caballero-de-la-sombra.mp3",
@@ -224,6 +254,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "amanecer-en-la-isla",
    "titulo": "Amanecer en la Isla",
    "mp3": "canciones/amanecer-en-la-isla.mp3",
@@ -237,6 +269,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "grito-de-la-silla",
    "titulo": "Grito de la Silla",
    "mp3": "canciones/grito-de-la-silla.mp3",
@@ -250,6 +284,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "muro-roto",
    "titulo": "Muro Roto",
    "mp3": "canciones/muro-roto.mp3",
@@ -263,12 +299,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "puno-de-flor",
    "titulo": "Puño de Flor",
    "mp3": "canciones/puno-de-flor.mp3",
    "descarga": "Asuka - Puño de Flor.mp3",
    "portada": "portadas/puno-de-flor.jpg",
-   "estilo": "Poptrap",
+   "estilo": "Pop trap",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\nCinta roja en mi muñeca, sangre del entrenamiento,\nsi caigo en la sombra, renazco con fuego en la piel.\n\n[Verse 1]\nCrecí entre hojas caídas de un bosque de Konoha,\nviendo cómo el viento arrancaba a mis compañeros.\nPerdí al chico que era mi luz, el dolor me marcó,\npero en cada lágrima guardé la promesa de ser fuerte.\n\n[Pre-Chorus]\nY aunque el silencio grite en los campos de guerra,\nsé que mi puño será la respuesta al vacío.\n\n[Chorus]\nPuño de flor, no seré la débil,\npuño de flor, romperé el ciclo.\nPuño de flor, mi sangre vibra fuerte,\npuño de flor, ahora soy yo.\nPuño de flor, no seré la débil,\npuño de flor, romperé el ciclo.\nPuño de flor, mi sangre vibra fuerte,\npuño de flor, ahora soy yo.\n\n[Verse 2]\nEntrené bajo la lluvia, bajo la mirada de mi maestro,\ncada golpe una lección, cada caída un renacer.\nLos recuerdos de la pérdida me empujan a avanzar,\ny el eco de mi nombre resuena en cada grito.\n\n[Chorus]\nPuño de flor, no seré la débil,\npuño de flor, romperé el ciclo.\npuño de flor, mi sangre vibra fuerte,\npuño de flor, ahora…\n\n[Bridge]\nEl giro llega cuando acepto mi culpa y mi orgullo,\nconvertiré el miedo en fuerza, el dolor en melodía.\nYa no seré sombra, seré la luz que corta la niebla.\n\n[Final Chorus]\nPuño de flor, no seré la débil,\npuño de flor, romperé el ciclo.\npuño de flor, mi sangre vibra fuerte,\npuño de flor, ahora soy yo.\n\n[Outro]\nCinta roja en mi muñeca, el amanecer de Konoha,\nlas promesas florecen, y mi puño escribe el futuro.",
    "fecha": "2026-12-21",
@@ -276,6 +314,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "nivelando-en-salsa",
    "titulo": "Nivelando en Salsa",
    "mp3": "canciones/nivelando-en-salsa.mp3",
@@ -289,6 +329,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "bajo-la-luz-de-la-luna",
    "titulo": "Bajo la luz de la luna",
    "mp3": "canciones/bajo-la-luz-de-la-luna.mp3",
@@ -302,6 +344,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "yo-sere-la-luz-del-metal",
    "titulo": "Yo seré la luz del metal",
    "mp3": "canciones/yo-sere-la-luz-del-metal.mp3",
@@ -315,6 +359,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "alas-sin-cielo-cuernos-de-fuego",
    "titulo": "Alas sin cielo, cuernos de fuego",
    "mp3": "canciones/alas-sin-cielo-cuernos-de-fuego.mp3",
@@ -328,6 +374,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "marea-de-suenos",
    "titulo": "Marea de Sueños",
    "mp3": "canciones/marea-de-suenos.mp3",
@@ -341,6 +389,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "motor-de-pixel",
    "titulo": "Motor de Pixel",
    "mp3": "canciones/motor-de-pixel.mp3",
@@ -354,6 +404,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "soy-la-sombra-del-vacio",
    "titulo": "Soy la Sombra del Vacío",
    "mp3": "canciones/soy-la-sombra-del-vacio.mp3",
@@ -367,6 +419,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "furia-del-pixel",
    "titulo": "Furia del Pixel",
    "mp3": "canciones/furia-del-pixel.mp3",
@@ -380,6 +434,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "codigo-de-konoha",
    "titulo": "Código de Konoha",
    "mp3": "canciones/codigo-de-konoha.mp3",
@@ -393,12 +449,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "cadenas-de-mi-mar",
    "titulo": "Cadenas de mi mar",
    "mp3": "canciones/cadenas-de-mi-mar.mp3",
    "descarga": "Asuka - Cadenas de mi mar.mp3",
    "portada": "portadas/cadenas-de-mi-mar.jpg",
-   "estilo": "Poptrap",
+   "estilo": "Pop trap",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\nTinta negra, el tatuaje bajo la piel,\nmi recuerdo de Arlong, sangre y miel.\n\n[Verse 1]\nNací en un pueblo que el mar devoró,\nmi familia, mi vida, todo se hundió.\nUn puñado de risas, una promesa rota,\nel viento del océano mi voz me llevó.\n\n[Pre-Chorus]\nCon la hoja del sol en la espalda,\naprendí a no temer al propio fracaso.\n\n[Chorus]\nCadenas de mi mar, rompo sin dudar,\ngrito al cielo que ya no voy a callar.\nCadenas de mi mar, latido sin parar,\npor fin pido ayuda, mi alma alzar.\nCadenas de mi mar, rompo sin dudar,\ngrito al cielo que ya no voy a callar.\n\n[Verse 2]\nArlong me mostró el filo del acero,\npero también la fuerza del deseo.\nPerdí mi hogar, pero gané mi voz,\nuna canción que rompe el viejo adiós.\n\n[Chorus]\nCadenas de mi mar, rompo sin dudar,\ngrito al cielo que ya no voy a callar.\nCadenas de mi mar, latido sin parar,\npor fin pido ayuda, mi alma alzar.\nCadenas de mi mar, rompo sin dudar,\ngrito al cielo que ya no voy a callar.\n\n[Bridge]\nSi el pasado es una ola que golpea,\nmi futuro será la espuma que crea.\nDejo atrás la culpa, abrazo la luz,\nmi corazón navega, sin miedo, sin cruz.\n\n[Final Chorus]\nCadenas de mi mar, rompo sin dudar,\ngrito al cielo que ya no voy a callar.\nCadenas de mi mar, latido sin parar,\npor fin pido ayuda, mi alma alzar.\nCadenas de mi mar, rompo sin dudar,\nesta vez el final es mi despertar.\n\n[Outro]\nEl tatuaje brilla, el sol vuelve a nacer,\nNami escribe su historia, libre de su ayer.",
    "fecha": "2026-12-16",
@@ -406,12 +464,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "vencere-al-sol",
    "titulo": "Venceré al Sol",
    "mp3": "canciones/vencere-al-sol.mp3",
    "descarga": "Asuka - Venceré al Sol.mp3",
    "portada": "portadas/vencere-al-sol.jpg",
-   "estilo": "Poptrap",
+   "estilo": "Pop trap",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\nBambú en la aldea, la caja de madera,\nla luz del amanecer me recuerda la guerra.\n\n[Verse 1]\nNací entre sombras, bajo la luna del monte,\nperdí mi voz humana, pero gané un fuego fuerte.\nMi hermano Tanjiro, su aliento, su promesa,\nes la llama que guía mi paso en la maleza.\n\n[Pre-Chorus]\nCada latido es un eco de sangre y de luz,\ncorro entre pétalos de sangre y de luz.\n\n[Chorus]\nVenceré al sol, mi sangre brillará,\nuna sombra que canta, un corazón sin parar.\nVenceré al sol, mi llama no morirá,\npor ti, por él, por la vida que volverá.\nVenceré al sol, mi sangre brillará,\nuna sombra que canta, un corazón sin parar.\nVenceré al sol, mi llama no morirá,\npor ti, por él, por la vida que volverá.\n\n[Verse 2]\nRecuerdo el bambú que crujía bajo mis pies,\nla caja de recuerdos, la promesa de ser.\nEl dolor de perder, la culpa que pesa,\npero la lealtad me empuja, no hay nada que me frene.\nCon 808 resonando, el mundo tembló,\nlas cuerdas del piano lloran, pero yo sigo.\n\n[Chorus]\nVenceré al sol, mi sangre brillará,\nuna sombra que canta, un corazón sin parar.\nVenceré al sol, mi llama no morirá,\npor ti, por él, por la vida que volverá.\nVenceré al sol, mi sangre brillará,\nuna sombra que canta, un corazón sin parar.\nVenceré al sol, mi llama no morirá,\npor ti, por él, por la vida que volverá.\n\n[Bridge]\nSi el amanecer es un espejo roto,\nmi reflejo es fuego, mi sombra es nota.\nNo soy solo demonio, soy guardiana del latido,\nel sol no me quema, me hace más fuerte.\n\n[Final Chorus]\nVenceré al sol, mi sangre brillará,\nuna sombra que canta, un corazón sin parar.\nVenceré al sol, mi llama no morirá,\npor ti, por él, por la vida que volverá.\nVenceré al sol, mi sangre brillará,\nuna sombra que canta, un corazón sin parar.\nVenceré al sol, mi llama nunca cesará,\ncon Tanjiro a mi lado, la oscuridad caerá.\n\n[Outro]\nBambú susurra, la caja se cierra,\nel sol se rinde, mi historia se queda.",
    "fecha": "2026-12-16",
@@ -419,6 +479,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "aqua-blade-fury",
    "titulo": "Aqua Blade Fury",
    "mp3": "canciones/aqua-blade-fury.mp3",
@@ -432,6 +494,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "cumbia-ki-ki-de-asuka",
    "titulo": "Cumbia Ki‑Ki de Asuka",
    "mp3": "canciones/cumbia-ki-ki-de-asuka.mp3",
@@ -445,12 +509,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "aprendi-a-decir-te-quiero",
    "titulo": "Aprendí a decir te quiero",
    "mp3": "canciones/aprendi-a-decir-te-quiero.mp3",
    "descarga": "Asuka - Aprendí a decir te quiero.mp3",
    "portada": "portadas/aprendi-a-decir-te-quiero.jpg",
-   "estilo": "Poptrap",
+   "estilo": "Pop trap",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\nPapel de carta, tinta que nunca se secó,\nmi mano tembló al escribir la última orden.\n\n[Verse 1]\nNací entre plumas, bajo la sombra de la guerra,\nperdí a la gente que juré proteger con palabras.\nCada despedida era un eco que no podía cerrar,\nhasta que una sonrisa de un cliente me hizo dudar.\n\n[Pre-Chorus]\nY entre notas de piano y el susurro del viento,\nmi corazón empezó a latir como nunca antes.\n\n[Chorus]\nAprendí a decir te quiero, en silencio y sin temor,\nuna frase que antes era solo tinta en papel.\nAprendí a decir te quiero, y el mundo cambió de color,\nuna luz que se enciende al final del último verso.\n\n[Verse 2]\nRecorrí ciudades rotas, entregué cartas sin nombre,\ncada adiós era un espejo de mi propia culpa.\nEncontré en los ojos de quien me escuchó la pista,\nque el amor no se escribe, se siente y se grita.\n\n[Chorus]\nAprendí a decir te quiero, en silencio y sin temor,\nuna frase que antes era solo tinta en papel.\nAprendí a decir te quiero, y el mundo cambió de color,\nuna luz que se enciende al final del último verso.\n\n[Bridge]\nY cuando el último 808 retumba, la culpa se vuelve canción,\nlas cuerdas del piano desatan la verdad que guardé.\nYa no soy solo una escriba, soy quien lleva su propio latido,\ny en cada “te quiero” descubro el rostro que busqué.\n\n[Final Chorus]\nAprendí a decir te quiero, en silencio y sin temor,\nuna frase que antes era solo tinta en papel.\nAprendí a decir te quiero, y el mundo cambió de color,\nuna luz que se enciende al final del último verso.\n\n[Outro]\nCarta sellada, ahora la llevo dentro,\nmi nombre es Violet, y mi historia es mi propio viento.",
    "fecha": "2026-12-14",
@@ -458,12 +524,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "bebop-en-la-ruta",
    "titulo": "Bebop en la Ruta",
    "mp3": "canciones/bebop-en-la-ruta.mp3",
    "descarga": "Asuka - Bebop en la Ruta.mp3",
    "portada": "portadas/bebop-en-la-ruta.jpg",
-   "estilo": "Lofi",
+   "estilo": "Lo-fi",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\ncrackle de vinilo, susurro de teclas, mi motor ronca bajo la luna de Tokio\n\n[Verse 1]\nSoy Asuka, codifico beats mientras el motor vibra, \nrecorro la ciudad como Spike en su nave, \nlas luces de neon pintan el asfalto, \nel jazz de Bebop suena en mi headset, \ncada línea de código es un riff, cada salto un salto cuántico.\n\n[Pre-Chorus]\nEn la pantalla veo el cielo estrellado, \nla caza de recompensas me llama, \nel bajo cálido abraza mis latidos.\n\n[Chorus]\nBebop, Bebop, en mi ruta sin fin, \nBebop, Bebop, bajo el beat del jazmín, \nBebop, Bebop, vibra mi motor y mi skin.\n\n[Verse 2]\nEntre cafés de Shibuya y torres de data, \nla melodía de la trompeta me guía, \ncomo un bounty hunter persigo bugs, \ncon mi moto y mi teclado, \nla galaxia de código se vuelve un riff improvisado.\n\n[Chorus]\nBebop, Bebop, en mi ruta sin fin, \nBebop, Bebop, bajo el beat del jazmín, \nBebop, Bebop, vibra mi motor y mi skin.\n\n[Bridge]\nEl polvo del espacio se mezcla con el polvo de la pista, \nlos recuerdos de la serie se funden en loops, \ny yo, programadora de sueños, \nrecreo el swing de la nave en cada compás.\n\n[Final Chorus]\nBebop, Bebop, en mi ruta sin fin, \nBebop, Bebop, bajo el beat del jazmín, \nBebop, Bebop, vibra mi motor y mi skin.\n\n[Outro]\nel vinilo susurra, la moto se apaga, \npero el eco de Bebop sigue en mi pantalla, \ny yo sigo rodando, entre bits y notas, \nsiempre en modo lo‑fi, siempre en modo Asuka.",
    "fecha": "2026-12-14",
@@ -471,12 +539,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "bajo-la-luz-del-bar",
    "titulo": "Bajo la luz del bar",
    "mp3": "canciones/bajo-la-luz-del-bar.mp3",
    "descarga": "Asuka - Bajo la luz del bar.mp3",
    "portada": "portadas/bajo-la-luz-del-bar.jpg",
-   "estilo": "Poptrap",
+   "estilo": "Pop trap",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\nCopa rota, neón que vibra, mi mano tiembla al servir.\n\n[Verse 1]\nNací entre los callejones de Nibel, bajo el humo de la fábrica.\nPerdí la inocencia cuando el fuego de un sueño se volvió ceniza.\nVi a Cloud caer, su mirada rota, y mi pecho se hizo acero.\nPrometí sostenerlo, aunque el mundo se deshaga en fuego y acero.\n\n[Pre-Chorus]\nY aunque la culpa me persiga como sombra en Midgar,\nmi lealtad es la llama que nunca dejará de arder.\n\n[Chorus]\nBajo la luz del bar, te guardo en mi pecho,\nBajo la luz del bar, nunca te soltaré.\nBajo la luz del bar, latimos al compás,\nBajo la luz del bar, hasta que el amanecer nos encuentre.\nBajo la luz del bar, te guardo en mi pecho.\n\n[Verse 2]\nRecuerdo la primera vez que la lluvia nos cubrió en los escombros,\nel sonido de tus pasos, la promesa de un futuro sin sombras.\nPerdí a muchos, pero tu sonrisa quedó como faro en la niebla.\nDecido seguir, aunque el peso sea mil 808 bajo mis pies.\n\n[Chorus]\nBajo la luz del bar, te guardo en mi pecho,\nBajo la luz del bar, nunca te soltaré.\nBajo la luz del bar, latimos al compás,\nBajo la luz del bar, hasta que el amanecer nos encuentre.\nBajo la luz del bar, te guardo en mi pecho.\n\n[Bridge]\nEn el clímax del silencio, descubro que el verdadero enemigo es mi miedo.\nDejo atrás la culpa, abrazo la fuerza que nace del dolor.\n\n[Final Chorus]\nBajo la luz del bar, te guardo en mi pecho,\nBajo la luz del bar, nunca te soltaré.\nBajo la luz del bar, latimos al compás,\nBajo la luz del bar, hasta que el amanecer nos encuentre.\nBajo la luz del bar, ya no temeré al final.\n\n[Outro]\nCopa rota, neón que apaga, pero mi voz sigue vibrando en el viento.",
    "fecha": "2026-12-11",
@@ -484,6 +554,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "neon-en-los-santos",
    "titulo": "Neón en Los Santos",
    "mp3": "canciones/neon-en-los-santos.mp3",
@@ -497,6 +569,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "codigo-mortal",
    "titulo": "Código Mortal",
    "mp3": "canciones/codigo-mortal.mp3",
@@ -510,6 +584,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "sombras-que-elijo",
    "titulo": "Sombras que elijo",
    "mp3": "canciones/sombras-que-elijo.mp3",
@@ -523,12 +599,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "entre-las-sombras-del-tiempo",
    "titulo": "Entre las sombras del tiempo",
    "mp3": "canciones/entre-las-sombras-del-tiempo.mp3",
    "descarga": "Asuka - Entre las sombras del tiempo.mp3",
    "portada": "portadas/entre-las-sombras-del-tiempo.jpg",
-   "estilo": "Poptrap",
+   "estilo": "Pop trap",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\nLa hoja de roble que caía en mi bolsillo,\nun susurro del viento que lleva tu nombre.\n\n[Verse 1]\nCaminé mil estaciones bajo cielos sin fin,\ncon la espada al cinto y el corazón en gris.\nPerdí a Himmel en la bruma de una batalla,\ny el eco de su risa quedó como una falla.\nLos recuerdos eran polvo, yo los guardaba en silencio,\nhasta que una mariposa mostró el valor del momento.\n\n[Pre-Chorus]\nAhora busco en cada paso la luz que dejaste,\nen la sombra de los árboles que aún susurran tu nombre.\n\n[Chorus]\nEntre las sombras del tiempo, yo volveré a sentir,\nlas pequeñas luces que el mundo quiso omitir.\nUn pétalo, una canción, un latido al pasar,\nEntre las sombras del tiempo, aprendo a amar.\nEntre las sombras del tiempo, yo volveré a sentir,\nlas pequeñas luces que el mundo quiso omitir.\nUn pétalo, una canción, un latido al pasar,\nEntre las sombras del tiempo, ahora sé respirar.\n\n[Verse 2]\nRecorrí ruinas donde el sol nunca se asoma,\nenseñé a los jóvenes a no temer a la sombra.\nCada despedida me recordó lo que dejé atrás,\ncomo el aroma de la lluvia que nunca volverá.\nDescubrí que la inmortalidad no es ausencia de fin,\nes la carga de ver florecer lo que nunca vi.\n\n[Chorus]\nEntre las sombras del tiempo, yo volveré a sentir,\nlas pequeñas luces que el mundo quiso omitir.\nUn pétalo, una canción, un latido al pasar,\nEntre las sombras del tiempo, aprendo a amar.\n\n[Bridge]\nSi el futuro es un lienzo y yo la pincelada,\npinto con lágrimas lo que el pasado guardó.\nNo volveré a perder la voz de aquel que amé,\nporque cada latido es un pacto con la eternidad.\n\n[Final Chorus]\nEntre las sombras del tiempo, yo volveré a sentir,\nlas pequeñas luces que el mundo quiso omitir.\nCada paso del camino lleva tu sombra en paz,\nEntre sombras del tiempo, mi corazón se enlaza.\n\n[Outro]\nLa hoja de roble vuelve a caer, ligera,\ncomo mi promesa de nunca olvidar la primavera.",
    "fecha": "2026-12-09",
@@ -536,6 +614,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "cuerdas-de-la-culpa",
    "titulo": "Cuerdas de la culpa",
    "mp3": "canciones/cuerdas-de-la-culpa.mp3",
@@ -549,6 +629,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "cosplay-sin-limites",
    "titulo": "¡Cosplay sin límites!",
    "mp3": "canciones/cosplay-sin-limites.mp3",
@@ -562,6 +644,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "turbo-kart-fury",
    "titulo": "Turbo Kart Fury",
    "mp3": "canciones/turbo-kart-fury.mp3",
@@ -575,6 +659,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "cadenas-de-midgar",
    "titulo": "Cadenas de Midgar",
    "mp3": "canciones/cadenas-de-midgar.mp3",
@@ -588,6 +674,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "bloques-de-amor",
    "titulo": "Bloques de Amor",
    "mp3": "canciones/bloques-de-amor.mp3",
@@ -601,6 +689,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "ecos-de-frieren",
    "titulo": "Ecos de Frieren",
    "mp3": "canciones/ecos-de-frieren.mp3",
@@ -614,6 +704,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "cumbia-del-ultimo-refugio",
    "titulo": "Cumbia del Último Refugio",
    "mp3": "canciones/cumbia-del-ultimo-refugio.mp3",
@@ -627,12 +719,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "rugido-del-yggdrasil",
    "titulo": "Rugido del Yggdrasil",
    "mp3": "canciones/rugido-del-yggdrasil.mp3",
    "descarga": "Asuka - Rugido del Yggdrasil.mp3",
    "portada": "portadas/rugido-del-yggdrasil.jpg",
-   "estilo": "Poptrap",
+   "estilo": "Pop trap",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\nPixel en la pantalla, 808 vibra, mi corazón late al ritmo del trueno nórdico.\n\n[Verse 1]\nSoy Asuka, coder en la night, moto bajo la luna, \ncon el mando en mano cruzo Midgard y la arena de Vanaheim.\nRío de sangre en el río de Hel, el fuego del Mjölnir me llama, \nmis dedos golpean teclas como martillos, rimen con el clamor del lobo.\n\n[Pre-Chorus]\nCada paso es un glitch, cada golpe un beat, \nla furia de Kratos se vuelve mi cheat code.\n\n[Chorus]\nYo soy la tormenta, yo soy el trueno, \nRugido del Yggdrasil, vibra en mi pecho.\nYo soy la tormenta, yo soy el trueno, \nRugido del Yggdrasil, vibra en mi pecho.\nYo soy la tormenta, yo soy el trueno, \nRugido del Yggdrasil, vibra en mi pecho.\n\n[Verse 2]\nEntre pinos de Asgard y la neblina de Jotunheim, \nmi motor ruge como el cuerno de Heimdall, \nprogramo rutas en Python, hackeo el destino del titán.\nLa paternidad de Atreus me recuerda que soy creadora, \ncomo mi código, forjo mundos, dejo huellas en la nieve.\n\n[Chorus]\nYo soy la tormenta, yo soy el trueno, \nRugido del Yggdrasil, vibra en mi pecho.\nYo soy la tormenta, yo soy el trueno, \nRugido del Yggdrasil, vibra en mi pecho.\nYo soy la tormenta, yo soy el trueno, \nRugido del Yggdrasil, vibra en mi pecho.\n\n[Bridge]\nCinemática, cuerdas que suben, el beat se vuelve aurora, \nmis 808s derriban los muros de Midgard, \ny en cada hi‑hat siento la caída de los dioses.\n\n[Final Chorus]\nYo soy la tormenta, yo soy el trueno, \nRugido del Yggdrasil, vibra en mi pecho.\nYo soy la tormenta, yo soy el trueno, \nRugido del Yggdrasil, vibra en mi pecho.\nYo soy la tormenta, yo soy el trueno, \nRugido del Yggdrasil, vibra en mi pecho.\n\n[Outro]\nDesconecto el mando, pero el eco sigue, \nmi motor ruge, mi código late, el juego nunca termina.",
    "fecha": "2026-12-05",
@@ -640,12 +734,14 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "susurro-de-veneno",
    "titulo": "Susurro de Veneno",
    "mp3": "canciones/susurro-de-veneno.mp3",
    "descarga": "Asuka - Susurro de Veneno.mp3",
    "portada": "portadas/susurro-de-veneno.jpg",
-   "estilo": "Lofi",
+   "estilo": "Lo-fi",
    "categoria": "Gaming y anime",
    "letra": "[Intro]\nEl filo de mi hoja brilla bajo la lluvia de pétalos,\nel aroma a jazmín me recuerda la última risa.\n\n[Verse 1]\nNací entre los cerezos, bajo el albor de la aldea,\nmi madre tejía sueños mientras yo dibujaba alas.\nUna noche, la sombra de la bestia arrasó el hogar,\ny el eco de la hermana que amaba se volvió silencio.\nGuardé su perfume en la punta de mi abanico,\ny juré que el viento llevaría su venganza.\n\n[Pre-Chorus]\nAhora, cada paso que doy sobre el polvo del bosque\nes una nota suave que busca redención.\n\n[Chorus]\nSusurro de veneno, dulce y letal,\nsonrío mientras el mundo tiembla.\nMis alas de mariposa, sombras en el cristal,\nSusurro de veneno, mi juramento final.\nSusurro de veneno, dulce y letal,\nsonrío mientras el mundo tiembla.\nMis alas de mariposa, sombras en el cristal,\nSusurro de veneno, la historia que no acaba.\n\n[Verse 2]\nRecorro los senderos donde el sol nunca se posa,\nel crujir del vinilo me recuerda a los pasos perdidos.\nEl bajo calienta mi pecho, como la llama que guardo,\ny el ritmo de la batería es el latido de mi culpa.\nCon cada golpe, libero la rabia que lleva mi nombre,\ny en cada acorde, la promesa de devolver la paz a mi hermana.\n\n[Chorus]\nSusurro de veneno, dulce y letal,\nsonrío mientras el mundo tiembla.\nMis alas de mariposa, sombras en el cristal,\nSusurro de veneno, mi juramento final.\nSusurro de veneno, dulce y letal,\nsonrío mientras el mundo tiembla.\nMis alas de mariposa, sombras en el cristal,\nSusurro de veneno, la historia que no acaba.\n\n[Bridge]\nSi el recuerdo es una hoja que nunca cae,\nseré la brisa que la lleva al cielo.\nNo es odio lo que me guía, sino la luz que ella dejó,\nun pacto de sangre y pétalos, eterno y suave.\n\n[Final Chorus]\nSusurro de veneno, dulce y letal,\nsonrío mientras el mundo tiembla.\nMis alas de mariposa, sombras en el cristal,\nSusurro de veneno, mi juramento final.\nSusurro de veneno, dulce y letal,\nsonrío mientras el mundo tiembla.\nMis alas de mariposa, sombras en el cristal,\nSusurro de veneno, la historia que no acaba.\n\n[Outro]\nEl vinilo cruje, la lluvia cesa,\ny el eco de su risa se funde con mi canción.",
    "fecha": "2026-12-01",
@@ -653,6 +749,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "llama-de-la-oscuridad",
    "titulo": "Llama de la Oscuridad",
    "mp3": "canciones/llama-de-la-oscuridad.mp3",
@@ -666,6 +764,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "mientras-quede-la-bufanda",
    "titulo": "Mientras quede la bufanda",
    "mp3": "canciones/mientras-quede-la-bufanda.mp3",
@@ -679,6 +779,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "sin-miedo-al-sol",
    "titulo": "Sin miedo al sol",
    "mp3": "canciones/sin-miedo-al-sol.mp3",
@@ -692,6 +794,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "nadie-me-pilota-a-mi",
    "titulo": "Nadie me pilota a mí",
    "mp3": "canciones/nadie-me-pilota-a-mi.mp3",
@@ -705,6 +809,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "mil-anos-tarde",
    "titulo": "Mil años tarde",
    "mp3": "canciones/mil-anos-tarde.mp3",
@@ -718,6 +824,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "pixel-rumble",
    "titulo": "Pixel Rumble",
    "mp3": "canciones/pixel-rumble.mp3",
@@ -731,6 +839,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "muro-de-libertad",
    "titulo": "Muro de Libertad",
    "mp3": "canciones/muro-de-libertad.mp3",
@@ -744,6 +854,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "circuitos-en-llamas",
    "titulo": "Circuitos en Llamas",
    "mp3": "canciones/circuitos-en-llamas.mp3",
@@ -757,6 +869,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "revolucion-de-luz",
    "titulo": "Revolución de Luz",
    "mp3": "canciones/revolucion-de-luz.mp3",
@@ -770,6 +884,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "circuito-de-fuego",
    "titulo": "Circuito de Fuego",
    "mp3": "canciones/circuito-de-fuego.mp3",
@@ -783,6 +899,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "codigo-y-asfalto",
    "titulo": "Código y Asfalto",
    "mp3": "canciones/codigo-y-asfalto.mp3",
@@ -796,6 +914,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "rugido-en-la-niebla",
    "titulo": "Rugido en la Niebla",
    "mp3": "canciones/rugido-en-la-niebla.mp3",
@@ -809,6 +929,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "bit-a-motor",
    "titulo": "Bit a Motor",
    "mp3": "canciones/bit-a-motor.mp3",
@@ -822,6 +944,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "aceleracion-pixelada",
    "titulo": "Aceleración Pixelada",
    "mp3": "canciones/aceleracion-pixelada.mp3",
@@ -835,6 +959,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "ruta-de-trueno",
    "titulo": "Ruta de Trueno",
    "mp3": "canciones/ruta-de-trueno.mp3",
@@ -848,6 +974,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "turbo-de-sangre",
    "titulo": "Turbo de Sangre",
    "mp3": "canciones/turbo-de-sangre.mp3",
@@ -861,6 +989,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "furia-en-el-bit",
    "titulo": "Furia en el Bit",
    "mp3": "canciones/furia-en-el-bit.mp3",
@@ -874,6 +1004,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "fuego-en-la-ram",
    "titulo": "Fuego en la RAM",
    "mp3": "canciones/fuego-en-la-ram.mp3",
@@ -887,6 +1019,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "motor-de-hierro",
    "titulo": "Motor de Hierro",
    "mp3": "canciones/motor-de-hierro.mp3",
@@ -900,6 +1034,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "calle-de-trueno",
    "titulo": "Calle de Trueno",
    "mp3": "canciones/calle-de-trueno.mp3",
@@ -913,6 +1049,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "alma-de-circuito",
    "titulo": "Alma de Circuito",
    "mp3": "canciones/alma-de-circuito.mp3",
@@ -926,6 +1064,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "aceleracion-de-fuego",
    "titulo": "Aceleración de Fuego",
    "mp3": "canciones/aceleracion-de-fuego.mp3",
@@ -939,6 +1079,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "codigo-en-llamas",
    "titulo": "Código en Llamas",
    "mp3": "canciones/codigo-en-llamas.mp3",
@@ -952,6 +1094,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "ritmo-de-acero",
    "titulo": "Ritmo de Acero",
    "mp3": "canciones/ritmo-de-acero.mp3",
@@ -965,6 +1109,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "rebeldia-de-bits",
    "titulo": "Rebeldía de Bits",
    "mp3": "canciones/rebeldia-de-bits.mp3",
@@ -978,6 +1124,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "pixel-y-asfalto",
    "titulo": "Pixel y Asfalto",
    "mp3": "canciones/pixel-y-asfalto.mp3",
@@ -991,6 +1139,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "circuitos-de-fuego",
    "titulo": "Circuitos de Fuego",
    "mp3": "canciones/circuitos-de-fuego.mp3",
@@ -1004,6 +1154,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "rugido-de-neon",
    "titulo": "Rugido de Neón",
    "mp3": "canciones/rugido-de-neon.mp3",
@@ -1017,6 +1169,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "aceleracion-nocturna",
    "titulo": "Aceleración Nocturna",
    "mp3": "canciones/aceleracion-nocturna.mp3",
@@ -1030,6 +1184,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "llamas-de-codigo",
    "titulo": "Llamas de Código",
    "mp3": "canciones/llamas-de-codigo.mp3",
@@ -1043,6 +1199,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "fuego-en-codigo",
    "titulo": "Fuego en Código",
    "mp3": "canciones/fuego-en-codigo.mp3",
@@ -1056,6 +1214,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "pixel-en-llamas",
    "titulo": "Pixel en Llamas",
    "mp3": "canciones/pixel-en-llamas.mp3",
@@ -1069,6 +1229,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "trueno-de-asfalto",
    "titulo": "Trueno de Asfalto",
    "mp3": "canciones/trueno-de-asfalto.mp3",
@@ -1082,6 +1244,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "ritmo-de-asfalto",
    "titulo": "Ritmo de Asfalto",
    "mp3": "canciones/ritmo-de-asfalto.mp3",
@@ -1095,6 +1259,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "fuego-en-la-pista",
    "titulo": "Fuego en la Pista",
    "mp3": "canciones/fuego-en-la-pista.mp3",
@@ -1108,6 +1274,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "codigo-y-ruedas",
    "titulo": "Código y Ruedas",
    "mp3": "canciones/codigo-y-ruedas.mp3",
@@ -1121,6 +1289,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "codigos-del-martillo",
    "titulo": "Códigos del Martillo",
    "mp3": "canciones/codigos-del-martillo.mp3",
@@ -1134,6 +1304,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "noche-en-ruedas",
    "titulo": "Noche en Ruedas",
    "mp3": "canciones/noche-en-ruedas.mp3",
@@ -1147,6 +1319,8 @@
    "duracion": "3:20"
   },
   {
+   "videoclip": "",
+   "youtube": "",
    "id": "nadie-se-queda-atras",
    "titulo": "Nadie se queda atrás",
    "mp3": "canciones/nadie-se-queda-atras.mp3",
@@ -1265,5 +1439,6 @@
    "src": "fotos/12.jpg?v=1797729257",
    "alt": "Asuka, imagen generada con IA"
   }
- ]
+ ],
+ "videoclips": []
 }
