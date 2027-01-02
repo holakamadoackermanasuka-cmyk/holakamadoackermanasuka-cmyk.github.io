@@ -1,5 +1,5 @@
 // Web de Asuka: se puede instalar como app y abre sin conexión (la música necesita internet).
-const CACHE = "asuka-v1";
+const CACHE = "asuka-v2";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icono-192.png", "icono-512.png",
               "fuentes/bebas.woff2", "fuentes/inter-400.woff2", "fuentes/inter-600.woff2", "fuentes/inter-800.woff2"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting())); });

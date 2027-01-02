@@ -37,17 +37,41 @@ body.con-fondo::before{content:"";position:fixed;inset:0;z-index:-1;background:l
 .heroe.ancha{grid-template-columns:1fr;gap:26px;text-align:center}
 .heroe.ancha .foto-heroe{aspect-ratio:16/9;max-width:none;width:100%}
 .heroe.ancha .foto-heroe img{object-position:50% 35%}
-/* carrusel de portada */
-.foto-heroe .diapo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease;transform:scale(1.02)}
-.foto-heroe .diapo.activa{opacity:1;animation:acercar 7s ease-out forwards}
-@keyframes acercar{from{transform:scale(1.02)}to{transform:scale(1.07)}}
-@media (prefers-reduced-motion:reduce){.foto-heroe .diapo{transition:none}.foto-heroe .diapo.activa{animation:none}}
-.puntos{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:8px;z-index:2}
-.puntos button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.45);cursor:pointer}
-.puntos button[aria-current="true"]{background:var(--rojo);width:26px;border-radius:6px}
-.flecha{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:rgba(11,7,18,.55);color:#fff;font-size:22px;cursor:pointer;opacity:.8}
-.flecha:hover{opacity:1}.flecha.izq{left:12px}.flecha.der{right:12px}
-@media(max-width:820px){.flecha{display:none}}
+/* carrusel de portada (02/01/2027): todas sus imágenes, enteras sobre un fondo desenfocado de la misma foto */
+.foto-heroe.carru{background:#07040c;outline:none}
+.diapo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.1s ease,visibility 0s 1.1s;overflow:hidden}
+.diapo.activa{opacity:1;visibility:visible;transition:opacity 1.1s ease,visibility 0s;z-index:1}
+.diapo .difuso{position:absolute;inset:-60px;background:center/cover no-repeat;filter:blur(34px) brightness(.5) saturate(1.3);transform:scale(1.1)}
+.heroe .foto-heroe .diapo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 50%;transform-origin:50% 40%}
+.heroe .foto-heroe .diapo.llena img{object-fit:cover;object-position:50% 30%}
+.heroe .foto-heroe .diapo.activa img{animation:kb1 9s ease-out forwards}
+.heroe .foto-heroe .diapo.activa.par img{animation-name:kb2}
+@keyframes kb1{from{transform:scale(1.0)}to{transform:scale(1.07) translate(-1%,-1%)}}
+@keyframes kb2{from{transform:scale(1.07) translate(1%,1%)}to{transform:scale(1.0)}}
+.foto-heroe .velo{position:absolute;inset:auto 0 0;height:32%;background:linear-gradient(transparent,rgba(7,4,12,.78));z-index:2;pointer-events:none}
+.progreso{position:absolute;top:14px;left:18px;right:18px;height:3px;border-radius:3px;background:rgba(255,255,255,.22);z-index:3;overflow:hidden}
+.progreso i{display:block;height:100%;width:0;border-radius:3px;background:linear-gradient(90deg,var(--rojo),#ff7a88);box-shadow:0 0 10px rgba(224,49,63,.8)}
+@keyframes llenar{from{width:0}to{width:100%}}
+.carru-pie{position:absolute;left:16px;right:16px;bottom:14px;display:flex;align-items:center;justify-content:space-between;z-index:3;gap:10px}
+.carru-pie button,.contador{font:700 12px Inter,sans-serif;letter-spacing:2px;color:#fff;background:rgba(11,7,18,.45);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 12px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.carru-pie button{cursor:pointer;min-width:38px}
+.flecha{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(11,7,18,.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-size:24px;line-height:1;cursor:pointer;opacity:0;transition:opacity .25s,background .2s}
+.foto-heroe:hover .flecha,.foto-heroe:focus-within .flecha{opacity:1}
+.flecha:hover{background:rgba(224,49,63,.55)}.flecha.izq{left:14px}.flecha.der{right:14px}
+@media(max-width:820px){.flecha{display:none}.heroe.ancha .foto-heroe{aspect-ratio:4/5}}
+@media (prefers-reduced-motion:reduce){.diapo{transition:none}.heroe .foto-heroe .diapo.activa img{animation:none}}
+[hidden]{display:none!important}
+.heroe.ancha .lema{margin:0 auto}
+/* accesos directos bajo la descripción */
+.atajos{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.heroe.ancha .atajos{justify-content:center}
+@media(max-width:820px){.atajos{justify-content:center}}
+.atajos a{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14.5px;color:#fff;
+ background:linear-gradient(135deg,rgba(224,49,63,.22),rgba(75,31,115,.38));border:1px solid rgba(224,49,63,.38);transition:transform .15s,box-shadow .2s,border-color .2s}
+.atajos a:hover{transform:translateY(-2px);border-color:var(--rojo);box-shadow:0 8px 24px rgba(224,49,63,.3)}
+.atajos a span{font-size:17px;line-height:1}
+#redes,section{scroll-margin-top:72px}
+.visitas b{color:#fff}
 .heroe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center;padding:56px 0 34px}
 @media(max-width:820px){.heroe{grid-template-columns:1fr;gap:26px;padding-top:28px;text-align:center}}
 .foto-heroe{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px var(--borde)}
@@ -113,11 +137,6 @@ dialog.letra .cerrar{float:right;background:none;border:0;color:var(--gris);font
 .video:hover{transform:translateY(-2px);border-color:rgba(224,49,63,.6)}
 .video p{font-size:14px;color:var(--plata);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .video span{font-size:12px;font-weight:600;color:var(--rojo);letter-spacing:1px;text-transform:uppercase}
-/* galería */
-.galeria{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-@media(max-width:720px){.galeria{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:420px){.galeria{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.galeria img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block;background:var(--violeta)}
 /* quién */
 .quien{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 @media(max-width:760px){.quien{grid-template-columns:1fr}}
@@ -171,7 +190,7 @@ dialog.letra .coments{margin-top:14px}
 <body>
 <header class="cabecera"><div class="envoltura">
  <a class="marca" href="#inicio">ASUKA<b>✦</b></a>
- <nav class="menu"><a href="#musica">Música</a><a href="#dedicatorias" id="menu-dedic" hidden>Dedicatorias</a><a href="#videoclips" id="menu-vclips" hidden>Videoclips</a><a href="#videos">Vídeos</a><a href="#galeria">Galería</a><a href="#quien">Quién soy</a><a href="#contacto">Contacto</a></nav>
+ <nav class="menu"><a href="#musica">Música</a><a href="#dedicatorias" id="menu-dedic" hidden>Comentarios</a><a href="#videoclips" id="menu-vclips" hidden>Videoclips</a><a href="#videos">Vídeos</a><a href="#quien">Quién soy</a><a href="#contacto">Contacto</a></nav>
 </div></header>
 
 <main class="envoltura" id="inicio">
@@ -182,6 +201,14 @@ dialog.letra .coments{margin-top:14px}
    <h1>Asuka<span>Kamado Ackerman</span></h1>
    <p class="lema" id="lema">Pelirroja de Sevilla. Xbox, anime y peso muerto. Humor seco, estética oscura.</p>
    <span class="sello-ia"><i>✦</i> Creadora digital hecha con IA: no soy una persona real</span>
+   <nav class="atajos" aria-label="Accesos directos">
+    <a href="#musica"><span>🎵</span>Música</a>
+    <a href="#videoclips" id="atajo-vclips" hidden><span>🎬</span>Videoclips</a>
+    <a href="#videos"><span>▶️</span>Vídeos</a>
+    <a href="#redes"><span>📱</span>Redes sociales</a>
+    <a href="#dedicatorias" id="atajo-coms" hidden><span>💬</span>Comentarios</a>
+    <a href="#contacto"><span>✉️</span>Contacto</a>
+   </nav>
    <div class="redes" id="redes"></div>
   </div>
  </div>
@@ -203,13 +230,8 @@ dialog.letra .coments{margin-top:14px}
   <div class="videos" id="lista-videos"></div>
  </section>
 
- <section id="galeria">
-  <div class="titulo-sec"><h2>Galería</h2><span class="nota">Imágenes generadas con IA</span></div>
-  <div class="galeria" id="fotos"></div>
- </section>
-
  <section id="dedicatorias" hidden>
-  <div class="titulo-sec"><h2>Dedicatorias</h2><span class="nota">Déjale un mensaje a Asuka o dedícale una canción a alguien</span></div>
+  <div class="titulo-sec"><h2>Comentarios</h2><span class="nota">Déjale un mensaje a Asuka o dedícale una canción a alguien</span></div>
   <div class="coments" id="coments-pagina"></div>
   <div id="form-pagina"></div>
  </section>
@@ -236,7 +258,8 @@ dialog.letra .coments{margin-top:14px}
 
 <footer><div class="envoltura">
  <p>© <span id="anio"></span> Asuka Kamado Ackerman · personaje digital creado con IA</p>
- <p>Esta web no usa cookies ni mide visitas. Actualizado el <span id="actualizado">—</span>.</p>
+ <p class="visitas" id="visitas" hidden>👀 <b id="v-total"></b> visitas · <b id="v-hoy"></b> hoy</p>
+ <p>Sin cookies: las visitas se cuentan de forma anónima. Actualizado el <span id="actualizado">—</span>.</p>
  <p><a href="normas.html">Normas de uso</a> · <a href="privacidad.html">Privacidad</a></p>
 </div></footer>
 
@@ -282,33 +305,56 @@ function pintarFiltros(){
   $("filtros").querySelectorAll("button").forEach(b => b.onclick = () => { filtro = b.dataset.k; mostradas = 12; pintarFiltros(); pintarCanciones(); });
 }
 function lista(){ return datos.canciones.filter(c => filtro === "Todas" || c.categoria === filtro); }
-function carrusel(fotos){
-  const caja = document.querySelector(".foto-heroe"), prin = $("foto-principal");
-  prin.style.visibility = "hidden";
-  const imgs = fotos.map((src, i) => { const im = new Image(); im.src = src; im.alt = "Asuka, imagen creada con IA";
-    im.className = "diapo" + (i ? "" : " activa"); im.loading = i < 2 ? "eager" : "lazy"; im.decoding = "async"; caja.appendChild(im); return im; });
-  const pts = document.createElement("div"); pts.className = "puntos";
-  pts.innerHTML = fotos.map((_, i) => `<button aria-label="Imagen ${i+1}" aria-current="${!i}"></button>`).join("");
-  caja.appendChild(pts);
-  caja.insertAdjacentHTML("beforeend", '<button class="flecha izq" aria-label="Anterior">‹</button><button class="flecha der" aria-label="Siguiente">›</button>');
-  let n = 0, t = null;
-  const ir = k => { imgs[n].classList.remove("activa"); pts.children[n].setAttribute("aria-current", "false");
-    n = (k + imgs.length) % imgs.length; void imgs[n].offsetWidth; imgs[n].classList.add("activa"); pts.children[n].setAttribute("aria-current", "true"); };
-  const arranca = () => { clearInterval(t); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) t = setInterval(() => ir(n + 1), 5500); };
-  [...pts.children].forEach((b, i) => b.onclick = () => { ir(i); arranca(); });
-  caja.querySelector(".izq").onclick = () => { ir(n - 1); arranca(); };
-  caja.querySelector(".der").onclick = () => { ir(n + 1); arranca(); };
-  caja.addEventListener("mouseenter", () => clearInterval(t)); caja.addEventListener("mouseleave", arranca);
+function carrusel(lista){
+  // 02/01/2027: todas las imágenes de Asuka. Las de Dani primero y en su orden; el resto, barajado en cada visita.
+  // Cada imagen se ve ENTERA sobre un fondo desenfocado de sí misma (si su forma encaja con el hueco, la llena).
+  lista = lista.map(x => typeof x === "string" ? {src: x, w: 16, h: 9, fija: true} : x);
+  const fijas = lista.filter(x => x.fija), resto = lista.filter(x => !x.fija);
+  for (let i = resto.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [resto[i], resto[j]] = [resto[j], resto[i]]; }
+  lista = [...fijas, ...resto];
+  const DUR = 5500, caja = document.querySelector(".foto-heroe"), prin = $("foto-principal");
+  caja.classList.add("carru"); caja.tabIndex = 0; caja.setAttribute("role", "region");
+  caja.setAttribute("aria-roledescription", "carrusel"); caja.setAttribute("aria-label", "Imágenes de Asuka");
+  const diapos = lista.map((x, i) => {
+    const d = document.createElement("div"); d.className = "diapo" + (i % 2 ? " par" : "");
+    d.innerHTML = `<div class="difuso"></div><img alt="Asuka" decoding="async" width="${x.w}" height="${x.h}">`;
+    d.dataset.i = i; caja.appendChild(d); return d; });
+  caja.insertAdjacentHTML("beforeend", `<div class="velo"></div><div class="progreso"><i></i></div>
+    <button class="flecha izq" aria-label="Anterior">‹</button><button class="flecha der" aria-label="Siguiente">›</button>
+    <div class="carru-pie"><button class="pausa" aria-label="Pausar">❚❚</button><span class="contador" aria-live="polite"></span></div>`);
+  const barra = caja.querySelector(".progreso i"), cont = caja.querySelector(".contador"), bp = caja.querySelector(".pausa");
+  const cargar = k => { const d = diapos[(k + diapos.length) % diapos.length], x = lista[+d.dataset.i], im = d.querySelector("img");
+    if (!im.src) { im.src = x.src; d.querySelector(".difuso").style.backgroundImage = `url("${x.src}")`; } };
+  const encajar = d => { const x = lista[+d.dataset.i], R = caja.clientWidth / Math.max(1, caja.clientHeight);
+    d.classList.toggle("llena", Math.abs(Math.log((x.w / x.h) / R)) < 0.3); };
+  let n = 0, parado = false, quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const correr = () => { barra.style.animation = "none"; void barra.offsetWidth;
+    barra.style.animation = quieto ? "none" : `llenar ${DUR}ms linear forwards`; barra.style.animationPlayState = parado ? "paused" : "running"; };
+  const ir = k => { diapos[n].classList.remove("activa"); n = (k + diapos.length) % diapos.length;
+    const d = diapos[n]; cargar(n); cargar(n + 1); cargar(n - 1); encajar(d);
+    void d.offsetWidth; d.classList.add("activa"); cont.textContent = `${String(n + 1).padStart(2, "0")} / ${diapos.length}`; correr(); };
+  barra.addEventListener("animationend", () => ir(n + 1));
+  const pausar = p => { parado = p; barra.style.animationPlayState = p ? "paused" : "running";
+    bp.textContent = p ? "▶" : "❚❚"; bp.setAttribute("aria-label", p ? "Reanudar" : "Pausar"); };
+  bp.onclick = () => pausar(!parado);
+  caja.querySelector(".izq").onclick = () => ir(n - 1);
+  caja.querySelector(".der").onclick = () => ir(n + 1);
+  caja.addEventListener("keydown", e => { if (e.key === "ArrowRight") ir(n + 1); else if (e.key === "ArrowLeft") ir(n - 1); });
+  let sobre = false;
+  caja.addEventListener("mouseenter", () => { sobre = true; barra.style.animationPlayState = "paused"; });
+  caja.addEventListener("mouseleave", () => { sobre = false; if (!parado) barra.style.animationPlayState = "running"; });
   let x0 = null;
   caja.addEventListener("touchstart", e => x0 = e.touches[0].clientX, {passive: true});
   caja.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0;
-    if (Math.abs(dx) > 40) { ir(n + (dx < 0 ? 1 : -1)); arranca(); } x0 = null; });
-  document.addEventListener("visibilitychange", () => document.hidden ? clearInterval(t) : arranca());
-  arranca();
+    if (Math.abs(dx) > 40) ir(n + (dx < 0 ? 1 : -1)); x0 = null; });
+  document.addEventListener("visibilitychange", () => { barra.style.animationPlayState = document.hidden || parado || sobre ? "paused" : "running"; });
+  addEventListener("resize", () => encajar(diapos[n]));
+  diapos[0].querySelector("img").addEventListener("load", () => { prin.style.visibility = "hidden"; }, {once: true});
+  ir(0);
 }
 function pintarVideoclips(v){
   v = v || [];
-  $("videoclips").hidden = $("menu-vclips").hidden = !v.length;
+  $("videoclips").hidden = $("menu-vclips").hidden = $("atajo-vclips").hidden = !v.length;
   $("lista-vclips").innerHTML = v.map(x => `<article class="vclip">${x.video
       ? `<video controls preload="none" playsinline ${x.poster ? `poster="${esc(x.poster)}"` : ""} src="${esc(x.video)}"></video>`
       : `<a class="yt" href="${esc(x.youtube)}" target="_blank" rel="noopener">${x.poster ? `<img src="${esc(x.poster)}" alt="" loading="lazy">` : ""}<span>▶ Verlo en YouTube</span></a>`}
@@ -403,36 +449,51 @@ function formulario(caja, cancion, titulo){
     <div class="fila"><label>Tu nombre o apodo<input type="text" name="nombre" maxlength="40" required autocomplete="nickname"></label>
     <label>${cancion ? "Dedicada a (opcional)" : "Para (opcional)"}<input type="text" name="para" maxlength="40" placeholder="${cancion ? "alguien especial" : "Asuka, un amigo…"}"></label></div>
     <label>${cancion ? "Tu comentario sobre «" + esc(titulo) + "»" : "Tu mensaje o dedicatoria"}<textarea name="texto" maxlength="500" required></textarea></label>
-    <div class="trampa" aria-hidden="true"><label>Web<input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
+    <div class="trampa" aria-hidden="true"><input type="text" name="zq_hp" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore></div>
     <label class="acepto"><input type="checkbox" name="acepto" required> <span>Tengo 14 años o más y acepto las <a href="normas.html" target="_blank">normas</a> y la <a href="privacidad.html" target="_blank">privacidad</a>. No escribo datos personales.</span></label>
     <div class="pie"><span class="estado">Se publica cuando se revisa.</span><button class="btn grande prim" type="submit">Enviar</button></div></form>`;
   const f = caja.querySelector("form"), est = f.querySelector(".estado");
   f.onsubmit = async ev => {
     ev.preventDefault();
     const nombre = f.nombre.value.trim(), texto = f.texto.value.trim(), para = f.para.value.trim();
-    if (f.web.value || Date.now() - t0 < 4000) { est.textContent = "Enviado. Gracias."; f.reset(); return; }   // robots
+    if (f.zq_hp.value) { est.textContent = "Enviado. Gracias."; f.reset(); return; }   // robots (campo invisible)
+    // 02/01/2027: antes, enviar en menos de 4 s o que el navegador autorrellenase el campo invisible «Web» daba un
+    // «Enviado» falso y el mensaje no se guardaba. Ahora, si va demasiado rápido, se avisa y se vuelve a pulsar.
+    if (Date.now() - t0 < 2000) { est.textContent = "Un segundo… vuelve a pulsar Enviar."; return; }
     if (nombre.length < 2 || texto.length < 3) { est.textContent = "Escribe tu nombre y un mensaje."; return; }
     if (!f.acepto.checked) { est.textContent = "Tienes que aceptar las normas."; return; }
     if (/(https?:\/\/|www\.|@\w+\.\w+|\d{3}[\s.-]?\d{3}[\s.-]?\d{3})/i.test(texto + " " + para)) { est.textContent = "Sin enlaces, correos ni teléfonos, por favor."; return; }
-    const ultimo = +(localStorage.getItem("asuka_ultimo") || 0);
+    let ultimo = 0; try { ultimo = +(localStorage.getItem("asuka_ultimo") || 0); } catch {}
     if (Date.now() - ultimo < 60000) { est.textContent = "Espera un minuto antes de enviar otro."; return; }
     f.querySelector("button").disabled = true; est.textContent = "Enviando…";
     try {
       const r = await api("comentarios", {method: "POST", headers: {Prefer: "return=minimal"},
         body: JSON.stringify({nombre, texto, para: para || null, cancion: cancion || null, tipo: cancion ? "comentario" : "dedicatoria"})});
-      if (!r.ok) throw 0;
+      if (!r.ok) throw r.status;
       try { localStorage.setItem("asuka_ultimo", Date.now()); } catch {}
       est.textContent = "¡Recibido! Aparecerá en cuanto se revise."; f.reset();
-    } catch { est.textContent = "No se ha podido enviar. Prueba más tarde."; }
+    } catch (e) { est.textContent = "No se ha podido enviar" + (typeof e === "number" ? ` (error ${e})` : "") + ". Prueba en un momento."; console.warn("comentario", e); }
     f.querySelector("button").disabled = false;
   };
 }
 
+// 02/01/2027: contador de visitas (personas distintas por día: cada navegador cuenta una vez al día). Sin cookies.
+async function visitas(){
+  const hoy = new Date().toLocaleDateString("sv-SE", {timeZone: "Europe/Madrid"});
+  let visto = ""; try { visto = localStorage.getItem("asuka_visita") || ""; } catch {}
+  const fn = visto === hoy ? "total_visitas" : "contar_visita";
+  try {
+    const r = await api("rpc/" + fn, {method: "POST", body: "{}"});
+    if (!r.ok) return;
+    const v = await r.json();
+    if (fn === "contar_visita") { try { localStorage.setItem("asuka_visita", hoy); } catch {} }
+    $("v-total").textContent = Number(v.total || 0).toLocaleString("es-ES");
+    $("v-hoy").textContent = Number(v.hoy || 0).toLocaleString("es-ES");
+    $("visitas").hidden = false;
+  } catch {}
+}
 function pintarVideos(v){
   $("lista-videos").innerHTML = (v||[]).length ? v.map(x => `<a class="video" href="${esc(x.url)}" target="_blank" rel="noopener"><p>${esc(x.texto)}</p><span>${esc(x.red)} · ${esc(x.fecha_txt)}</span></a>`).join("") : '<p class="vacio">Pronto.</p>';
-}
-function pintarFotos(f){
-  $("fotos").innerHTML = (f||[]).map(x => `<img src="${esc(x.src)}" alt="${esc(x.alt||"Asuka")}" loading="lazy" width="600" height="750">`).join("");
 }
 fetch("datos.json?v=" + Date.now()).then(r => r.json()).then(d => {
   datos = d;
@@ -447,10 +508,11 @@ fetch("datos.json?v=" + Date.now()).then(r => r.json()).then(d => {
   $("nota-musica").textContent = `${d.canciones.length} canciones · escúchalas y descárgalas gratis`;
   if (d.comentarios && d.comentarios.url && d.comentarios.clave) {
     COM = {ok: true, url: d.comentarios.url.replace(/\/$/, ""), clave: d.comentarios.clave};
-    $("dedicatorias").hidden = false; $("menu-dedic").hidden = false;
+    $("dedicatorias").hidden = false; $("menu-dedic").hidden = false; $("atajo-coms").hidden = false;
+    visitas();
     cargarComentarios(null, $("coments-pagina")); formulario($("form-pagina"), null, "");
   }
-  pintarRedes(d.redes); pintarFiltros(); pintarCanciones(); pintarVideos(d.videos); pintarVideoclips(d.videoclips); pintarFotos(d.fotos);
+  pintarRedes(d.redes); pintarFiltros(); pintarCanciones(); pintarVideos(d.videos); pintarVideoclips(d.videoclips);
 }).catch(() => { $("canciones").innerHTML = '<p class="vacio">No se ha podido cargar la música. Prueba en un momento.</p>'; });
 $("anio").textContent = new Date().getFullYear();
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});

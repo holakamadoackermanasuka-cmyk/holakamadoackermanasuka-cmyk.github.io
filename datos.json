@@ -10,14 +10,859 @@
  "foto_principal": "portada.jpg?v=20820",
  "portada_ancha": true,
  "carrusel": [
-  "carrusel/01.jpg?v=1798804310",
-  "carrusel/02.jpg?v=1798804310",
-  "carrusel/03.jpg?v=1798804310",
-  "carrusel/04.jpg?v=1798804310",
-  "carrusel/05.jpg?v=1798804310",
-  "carrusel/06.jpg?v=1798804310",
-  "carrusel/07.jpg?v=1798804310",
-  "carrusel/08.jpg?v=1798804310"
+  {
+   "src": "carrusel/01.jpg?v=1798804310",
+   "w": 1920,
+   "h": 1080,
+   "fija": true
+  },
+  {
+   "src": "carrusel/02.jpg?v=1798804310",
+   "w": 1920,
+   "h": 1080,
+   "fija": true
+  },
+  {
+   "src": "carrusel/03.jpg?v=1798804310",
+   "w": 1920,
+   "h": 1080,
+   "fija": true
+  },
+  {
+   "src": "carrusel/04.jpg?v=1798804310",
+   "w": 1920,
+   "h": 1080,
+   "fija": true
+  },
+  {
+   "src": "carrusel/05.jpg?v=1798804310",
+   "w": 1920,
+   "h": 1080,
+   "fija": true
+  },
+  {
+   "src": "carrusel/06.jpg?v=1798804310",
+   "w": 1920,
+   "h": 1080,
+   "fija": true
+  },
+  {
+   "src": "carrusel/07.jpg?v=1798804310",
+   "w": 1920,
+   "h": 1080,
+   "fija": true
+  },
+  {
+   "src": "carrusel/08.jpg?v=1798804310",
+   "w": 1920,
+   "h": 1080,
+   "fija": true
+  },
+  {
+   "src": "carrusel/r-ref20261116071925.jpg?v=1798853879",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071919.jpg?v=1798853683",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071918.jpg?v=1798853676",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071916.jpg?v=1798767419",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071914.jpg?v=1798767410",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071909.jpg?v=1798767386",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071908.jpg?v=1798767297",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071906.jpg?v=1798680846",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071902.jpg?v=1798680586",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071895.jpg?v=1798592593",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071888.jpg?v=1798507252",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071881.jpg?v=1798419929",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071879.jpg?v=1798419911",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071878.jpg?v=1798419906",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071877.jpg?v=1798419898",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071876.jpg?v=1798419892",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071874.jpg?v=1798419813",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071873.jpg?v=1798338115",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071872.jpg?v=1798338109",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071865.jpg?v=1798250227",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071864.jpg?v=1798250224",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071862.jpg?v=1798250096",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071861.jpg?v=1798250085",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071860.jpg?v=1798250077",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071859.jpg?v=1798250045",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071858.jpg?v=1798250039",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071857.jpg?v=1798162573",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071856.jpg?v=1798162558",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071855.jpg?v=1798162503",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071854.jpg?v=1798162482",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071853.jpg?v=1798162476",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071852.jpg?v=1798162460",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071851.jpg?v=1798162453",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071850.jpg?v=1798074793",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071849.jpg?v=1798074786",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071848.jpg?v=1798074782",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071844.jpg?v=1798074562",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071838.jpg?v=1797988670",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071836.jpg?v=1797988659",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071835.jpg?v=1797988554",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071834.jpg?v=1797988547",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071833.jpg?v=1797988532",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071832.jpg?v=1797988511",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071831.jpg?v=1797902726",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071830.jpg?v=1797902714",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071827.jpg?v=1797815739",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071823.jpg?v=1797815677",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071822.jpg?v=1797815658",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071821.jpg?v=1797815653",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071820.jpg?v=1797815647",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071819.jpg?v=1797729257",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071815.jpg?v=1797729240",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071813.jpg?v=1797729229",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071812.jpg?v=1797729134",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071810.jpg?v=1797729099",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071809.jpg?v=1797729096",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071808.jpg?v=1797729005",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071807.jpg?v=1797728991",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071806.jpg?v=1797728985",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071797.jpg?v=1797643042",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071795.jpg?v=1797642923",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071783.jpg?v=1797556758",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071782.jpg?v=1797556754",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071780.jpg?v=1797556639",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071776.jpg?v=1797469255",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071775.jpg?v=1797469251",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071774.jpg?v=1797469246",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071773.jpg?v=1797469241",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071769.jpg?v=1797469126",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071766.jpg?v=1797469001",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071764.jpg?v=1797384465",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071763.jpg?v=1797384459",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071762.jpg?v=1797384450",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071759.jpg?v=1797384397",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071758.jpg?v=1797297528",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071756.jpg?v=1797297462",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071755.jpg?v=1797297447",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071753.jpg?v=1797297424",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071752.jpg?v=1797297418",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071750.jpg?v=1797212145",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071744.jpg?v=1797211905",
+   "w": 768,
+   "h": 1152
+  },
+  {
+   "src": "carrusel/r-ref20261116071735.jpg?v=1796606760",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071733.jpg?v=1796606748",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071729.jpg?v=1796519466",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071728.jpg?v=1796519461",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071725.jpg?v=1796519433",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071723.jpg?v=1796519423",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071716.jpg?v=1796519382",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071708.jpg?v=1796433240",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071704.jpg?v=1796433222",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071703.jpg?v=1796433211",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071702.jpg?v=1796433206",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071697.jpg?v=1796258134",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071696.jpg?v=1796258130",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071695.jpg?v=1796258125",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071692.jpg?v=1796258110",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071691.jpg?v=1796258105",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071690.jpg?v=1796258099",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071687.jpg?v=1796172581",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071685.jpg?v=1796172571",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071684.jpg?v=1796172566",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071681.jpg?v=1796172551",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071679.jpg?v=1796172541",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071676.jpg?v=1796172525",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071671.jpg?v=1796085323",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071667.jpg?v=1796085304",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071666.jpg?v=1796085299",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071665.jpg?v=1796085294",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071663.jpg?v=1796085282",
+   "w": 832,
+   "h": 1216
+  },
+  {
+   "src": "carrusel/r-ref20261116071661.jpg?v=1795998396",
+   "w": 1080,
+   "h": 1151
+  },
+  {
+   "src": "carrusel/r-ref20261116071660.jpg?v=1795998391",
+   "w": 1080,
+   "h": 1026
+  },
+  {
+   "src": "carrusel/r-ref20261116071658.jpg?v=1795998380",
+   "w": 1080,
+   "h": 787
+  },
+  {
+   "src": "carrusel/r-ref20261116071657.jpg?v=1795998375",
+   "w": 1080,
+   "h": 1137
+  },
+  {
+   "src": "carrusel/r-ref20261116071656.jpg?v=1795998370",
+   "w": 1080,
+   "h": 1181
+  },
+  {
+   "src": "carrusel/r-ref20261116071655.jpg?v=1795998364",
+   "w": 1080,
+   "h": 1053
+  },
+  {
+   "src": "carrusel/r-ref20261116071654.jpg?v=1795998358",
+   "w": 1080,
+   "h": 1151
+  },
+  {
+   "src": "carrusel/r-ref20261116071653.jpg?v=1795998352",
+   "w": 1080,
+   "h": 1013
+  },
+  {
+   "src": "carrusel/r-ref20261116071651.jpg?v=1795912467",
+   "w": 1080,
+   "h": 837
+  },
+  {
+   "src": "carrusel/r-ref20261116071650.jpg?v=1795912462",
+   "w": 1080,
+   "h": 787
+  },
+  {
+   "src": "carrusel/r-ref20261116071648.jpg?v=1795912453",
+   "w": 1080,
+   "h": 1013
+  },
+  {
+   "src": "carrusel/r-ref20261116071646.jpg?v=1795912441",
+   "w": 1080,
+   "h": 963
+  },
+  {
+   "src": "carrusel/r-ref20261116071643.jpg?v=1795912422",
+   "w": 1080,
+   "h": 963
+  },
+  {
+   "src": "carrusel/r-ref20261116071642.jpg?v=1795912415",
+   "w": 1080,
+   "h": 1181
+  },
+  {
+   "src": "carrusel/r-ref20261116071641.jpg?v=1795895925",
+   "w": 1080,
+   "h": 1122
+  },
+  {
+   "src": "carrusel/r-ref20261116071640.jpg?v=1795895920",
+   "w": 1080,
+   "h": 963
+  },
+  {
+   "src": "carrusel/r-ref20261116071638.jpg?v=1795895911",
+   "w": 1080,
+   "h": 787
+  },
+  {
+   "src": "carrusel/r-ref20261116071636.jpg?v=1795895901",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "src": "carrusel/r-ref20261116071633.jpg?v=1795895878",
+   "w": 1080,
+   "h": 1181
+  },
+  {
+   "src": "carrusel/r-tg20261126-221050.jpg?v=1795727450",
+   "w": 1080,
+   "h": 608
+  },
+  {
+   "src": "carrusel/r-tg20261126-215857.jpg?v=1795726737",
+   "w": 1080,
+   "h": 720
+  },
+  {
+   "src": "carrusel/r-tg20261124-112815.jpg?v=1795516095",
+   "w": 1080,
+   "h": 864
+  },
+  {
+   "src": "carrusel/r-ref20261116071599.jpg?v=1795394287",
+   "w": 1080,
+   "h": 816
+  },
+  {
+   "src": "carrusel/r-ref20261116071586.jpg?v=1795308539",
+   "w": 1009,
+   "h": 1350
+  },
+  {
+   "src": "carrusel/r-ref20261116071576.jpg?v=1795135991",
+   "w": 1074,
+   "h": 1350
+  },
+  {
+   "src": "carrusel/r-ref20261116071561.jpg?v=1795047224",
+   "w": 1080,
+   "h": 816
+  },
+  {
+   "src": "carrusel/r-ref50407.jpg?v=1794818896",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "src": "carrusel/r-tg20261112-174853.jpg?v=1794502133",
+   "w": 1080,
+   "h": 810
+  },
+  {
+   "src": "carrusel/r-dup-referencias-ref74.jpg?v=1793637573",
+   "w": 1079,
+   "h": 1350
+  },
+  {
+   "src": "carrusel/r-dup-referencias-ref164.jpg?v=1793824282",
+   "w": 413,
+   "h": 624
+  },
+  {
+   "src": "carrusel/r-dup-referencias-ref160.jpg?v=1793824282",
+   "w": 415,
+   "h": 624
+  },
+  {
+   "src": "carrusel/r-dup-referencias-ref141.jpg?v=1793824282",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "src": "carrusel/r-dup-referencias-ref138.jpg?v=1793824282",
+   "w": 1012,
+   "h": 1350
+  },
+  {
+   "src": "carrusel/r-dup-referencias-ref135.jpg?v=1793824282",
+   "w": 1080,
+   "h": 810
+  },
+  {
+   "src": "carrusel/r-dup-referencias-ref134.jpg?v=1793824282",
+   "w": 1080,
+   "h": 810
+  },
+  {
+   "src": "carrusel/r-dup-referencias-ref127.jpg?v=1793664330",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "src": "carrusel/r-c11-050.jpg?v=1794259530",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "src": "carrusel/r-c10-049.jpg?v=1794259530",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "src": "carrusel/r-c08-047.jpg?v=1794259530",
+   "w": 900,
+   "h": 1350
+  },
+  {
+   "src": "carrusel/r-c07-046.jpg?v=1794259530",
+   "w": 1012,
+   "h": 1350
+  },
+  {
+   "src": "carrusel/r-c06-005.jpg?v=1794259530",
+   "w": 397,
+   "h": 392
+  },
+  {
+   "src": "carrusel/r-c02-030.jpg?v=1794259530",
+   "w": 231,
+   "h": 433
+  },
+  {
+   "src": "carrusel/r-c02-029.jpg?v=1794259530",
+   "w": 235,
+   "h": 433
+  },
+  {
+   "src": "carrusel/r-c02-027.jpg?v=1794259530",
+   "w": 244,
+   "h": 433
+  },
+  {
+   "src": "carrusel/r-c02-025.jpg?v=1794259530",
+   "w": 419,
+   "h": 405
+  },
+  {
+   "src": "carrusel/r-c02-024.jpg?v=1794259530",
+   "w": 263,
+   "h": 405
+  },
+  {
+   "src": "carrusel/r-c02-022.jpg?v=1794259530",
+   "w": 291,
+   "h": 405
+  },
+  {
+   "src": "carrusel/r-c02-021.jpg?v=1794259530",
+   "w": 212,
+   "h": 453
+  },
+  {
+   "src": "carrusel/r-c02-019.jpg?v=1794259530",
+   "w": 256,
+   "h": 453
+  },
+  {
+   "src": "carrusel/r-c02-017.jpg?v=1794259530",
+   "w": 251,
+   "h": 453
+  },
+  {
+   "src": "carrusel/r-c01-016.jpg?v=1794259530",
+   "w": 298,
+   "h": 326
+  },
+  {
+   "src": "carrusel/r-c01-015.jpg?v=1794259530",
+   "w": 300,
+   "h": 326
+  }
  ],
  "fondo": "fondo.jpg?v=1798803691",
  "redes": [
@@ -1428,56 +2273,6 @@
    "texto": "Una calle que te suelta más chismes que el grupito de la uni.",
    "red": "YouTube",
    "fecha_txt": "31 dic 2026"
-  }
- ],
- "fotos": [
-  {
-   "src": "fotos/01.jpg?v=1794818896",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/02.jpg?v=1794259530",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/03.jpg?v=1794259530",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/04.jpg?v=1798250227",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/05.jpg?v=1794259530",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/06.jpg?v=1794259530",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/07.jpg?v=1797297528",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/08.jpg?v=1797384459",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/09.jpg?v=1794259530",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/10.jpg?v=1797988670",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/11.jpg?v=1794259530",
-   "alt": "Asuka, imagen generada con IA"
-  },
-  {
-   "src": "fotos/12.jpg?v=1796172525",
-   "alt": "Asuka, imagen generada con IA"
   }
  ],
  "videoclips": [
