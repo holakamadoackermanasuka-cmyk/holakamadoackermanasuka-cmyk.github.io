@@ -1,5 +1,5 @@
 {
- "actualizado": "1 ene 2027",
+ "actualizado": "2 ene 2027",
  "lema": "Pelirroja de Sevilla. Xbox, anime y peso muerto. Humor seco, estética oscura.",
  "bio": "Asuka, de Sevilla. Paso el día entre Xbox, maratones de anime y el gimnasio. Me gustan los retos duros, tanto mentales como de peso. Juego Dark Souls y Valorant, no me pierdo ni un episodio de Attack on Titan, y cuando entreno siempre intento superar mi PR de la barra. Sin filtros, sin drama",
  "comentarios": {
@@ -7,7 +7,7 @@
   "clave": "sb_publishable_3niqSBwo6CdGcN0mcLyWnA_wF5rbqRE"
  },
  "correo": "hola.kamadoackermanasuka@gmail.com",
- "foto_principal": "portada.jpg?v=20819",
+ "foto_principal": "portada.jpg?v=20820",
  "portada_ancha": true,
  "carrusel": [
   "carrusel/01.jpg?v=1798804310",
@@ -53,6 +53,36 @@
   }
  ],
  "canciones": [
+  {
+   "videoclip": "",
+   "youtube": "",
+   "id": "llave-bajo-la-luz",
+   "titulo": "Llave bajo la luz",
+   "mp3": "canciones/llave-bajo-la-luz.mp3",
+   "descarga": "Asuka - Llave bajo la luz.mp3",
+   "portada": "portadas/llave-bajo-la-luz.jpg",
+   "estilo": "Villancico flamenco",
+   "categoria": "Navidad",
+   "letra": "[Intro]\nCampanas lejanas y una guitarra que suspira, bajo el albero de luces.\n\n[Verse 1]\nCon la moto bajo el brazo y el viento de Triana en la piel,\nla calle de la Alfalfa me abraza con su frío de azahar.\nBusco la llave que dejé en la mesa del bar,\nDonde el pavo huele a canela y el vino a mar.\n\n[Pre-Chorus]\nUna palmada, el ritmo del barrio,\nSe cuela entre risas y la gente que charla.\n\n[Chorus]\nLlave bajo la luz, suena mi risa al hallarla,\nSe vuelve canto, la noche se enciende.\nLlave bajo la luz, mi moto vuelve a latir,\nY el barrio celebra, fiesta sin medida.\n\n[Verse 2]\nEn el patio la zambomba vibra,\nYo juego al código, el móvil vibra sin fin.\nUna notificación: \"¡Feliz Navidad!\"\nY yo respondo con un emoji de motor.\n\n[Pre-Chorus]\nPalmas que cuentan historias de turrón y de bits,\nDe anime y de loops, de firmware y de git.\n\n[Chorus]\nLlave bajo la luz, suena mi risa al hallarla,\nSe vuelve canto, la noche se enciende.\nLlave bajo la luz, mi moto vuelve a latir,\nY el barrio celebra, fiesta sin medida.\n\n[Bridge]\nEntre el aroma a mazapán y el humo del cigarro,\nRecuerdo la primera carrera por la Plaza.\nLa llave brilla, espejo de mi reflejo,\nY el viento del Guadalquivir lleva mi eco.\n\n[Final Chorus]\nLlave bajo la luz, suena mi risa al hallarla,\nSe vuelve canto, la noche se enciende.\nLlave bajo la luz, mi moto vuelve a latir,\nY el barrio celebra, ahora todos somos uno.\n\n[Outro]\nSe apagan las luces, pero el latido queda,\nY en cada esquina suena mi canción.",
+   "fecha": "2027-01-02",
+   "fecha_txt": "2 ene 2027",
+   "duracion": "3:20"
+  },
+  {
+   "videoclip": "",
+   "youtube": "",
+   "id": "eco-de-la-giralda-en-mi-movil",
+   "titulo": "Eco de la Giralda en mi móvil",
+   "mp3": "canciones/eco-de-la-giralda-en-mi-movil.mp3",
+   "descarga": "Asuka - Eco de la Giralda en mi móvil.mp3",
+   "portada": "portadas/eco-de-la-giralda-en-mi-movil.jpg",
+   "estilo": "Villancico flamenco",
+   "categoria": "Navidad",
+   "letra": "[Intro]\n¡Ay, que suena el móvil bajo la luz de la Giralda!\n[Verse 1]\nEn la calle Feria, mi bufanda roja vibra,\nel perfume del azahar y el click del teclado.\nMiro el árbol, luces que parpadean como sprites,\npero mi inbox está vacío, un mensaje sin abrir.\n[Pre-Chorus]\nUna notificación que nunca llegó a sonar,\ncomo el segundero de la plaza que se ha detenido.\n[Chorus]\nEco de la Giralda en mi móvil,\nuna luz que titila sin decir palabra.\nEco de la Giralda en mi móvil,\ny yo sigo cantando bajo la nieve del barrio.\n[Verse 2]\nEntre palmas y el aroma a churros, recuerdo\nel mensaje de la tía Lola que quedó en el chat.\nEl móvil vibra una vez, luego se calla,\ncomo la última vela que se apaga en la mesa.\n[Pre-Bridge]\nYo, programadora, juego con código y con sueños,\npero el latido se escapa entre líneas de texto.\n[Bridge]\nPalmas al compás del silencio, guitarra suspira,\nmi voz se eleva y rompe la madrugada.\n[Final Chorus]\nEco de la Giralda en mi móvil,\nuna luz que titila sin decir palabra.\nEco de la Giralda en mi móvil,\ny ahora el mensaje se vuelve mi canción.\n[Outro]\nQue la noche te encuentre con el móvil en mano,\n¡y que nunca te falte una historia que contar!",
+   "fecha": "2027-01-02",
+   "fecha_txt": "2 ene 2027",
+   "duracion": "3:20"
+  },
   {
    "videoclip": "",
    "youtube": "",
@@ -1346,6 +1376,24 @@
  ],
  "videos": [
   {
+   "url": "https://youtube.com/shorts/ND35ZDBfTWQ",
+   "texto": "Un día de juego, neón y calle.",
+   "red": "YouTube",
+   "fecha_txt": "2 ene 2027"
+  },
+  {
+   "url": "https://youtube.com/shorts/QGsr6PX8Nqk",
+   "texto": "Un día de invierno en Sevilla, entre partidas y entrenos.",
+   "red": "YouTube",
+   "fecha_txt": "2 ene 2027"
+  },
+  {
+   "url": "https://youtube.com/shorts/DxVm82Zv54E",
+   "texto": "Luces, música y una partida que no se olvida.",
+   "red": "YouTube",
+   "fecha_txt": "2 ene 2027"
+  },
+  {
    "url": "https://youtube.com/shorts/L-5OwTDcHk4",
    "texto": "Feliz año, gente.",
    "red": "YouTube",
@@ -1380,24 +1428,6 @@
    "texto": "Una calle que te suelta más chismes que el grupito de la uni.",
    "red": "YouTube",
    "fecha_txt": "31 dic 2026"
-  },
-  {
-   "url": "https://youtube.com/shorts/jrfO3MPM1c8",
-   "texto": "Empiezo el día en la calle y termino atrapada en un pixel.",
-   "red": "YouTube",
-   "fecha_txt": "31 dic 2026"
-  },
-  {
-   "url": "https://youtube.com/shorts/XwGBOkA2UfY",
-   "texto": "Un día de invierno entre luces, juego y estilo.",
-   "red": "YouTube",
-   "fecha_txt": "30 dic 2026"
-  },
-  {
-   "url": "https://youtube.com/shorts/sLdcdDCt0DI",
-   "texto": "Mándaselo a tu dúo de partidas y cuéntanos tu top en los comentarios.",
-   "red": "YouTube",
-   "fecha_txt": "30 dic 2026"
   }
  ],
  "fotos": [
@@ -1410,11 +1440,11 @@
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/03.jpg?v=1798250227",
+   "src": "fotos/03.jpg?v=1794259530",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/04.jpg?v=1794259530",
+   "src": "fotos/04.jpg?v=1798250227",
    "alt": "Asuka, imagen generada con IA"
   },
   {
@@ -1430,23 +1460,23 @@
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/08.jpg?v=1794259530",
+   "src": "fotos/08.jpg?v=1797384459",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/09.jpg?v=1797988670",
+   "src": "fotos/09.jpg?v=1794259530",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/10.jpg?v=1794259530",
+   "src": "fotos/10.jpg?v=1797988670",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/11.jpg?v=1796172525",
+   "src": "fotos/11.jpg?v=1794259530",
    "alt": "Asuka, imagen generada con IA"
   },
   {
-   "src": "fotos/12.jpg?v=1797815739",
+   "src": "fotos/12.jpg?v=1796172525",
    "alt": "Asuka, imagen generada con IA"
   }
  ],
